@@ -1,0 +1,140 @@
+[
+  {
+    "shopifyId": "gid://shopify/Collection/318592122998",
+    "legacyId": "318592122998",
+    "handle": "discovery-kit",
+    "title": "Discovery Kit",
+    "description": "",
+    "image": {
+      "src": "https://cdn.shopify.com/s/files/1/1739/0033/collections/2631733_03.png?v=1772652661",
+      "alt": "Discovery Kit"
+    },
+    "updatedAt": "2026-03-09T04:04:25-07:00",
+    "productCount": 1,
+    "productHandles": [
+      "discovery-kit-bestsellers-perfume-oil"
+    ]
+  },
+  {
+    "shopifyId": "gid://shopify/Collection/417323780",
+    "legacyId": "417323780",
+    "handle": "massage-oils",
+    "title": "Massage Oils",
+    "description": "",
+    "image": {
+      "src": "https://cdn.shopify.com/s/files/1/1739/0033/collections/MassageOils_Sq.png?v=1486426313",
+      "alt": "Massage Oils"
+    },
+    "updatedAt": "2026-03-10T04:03:39-07:00",
+    "productCount": 5,
+    "productHandles": [
+      "active-massage-oil-4oz",
+      "ayurvedic-massage-oil-4oz",
+      "deep-relaxation-massage-oil-4oz",
+      "radiant-skin-massage-oil-4oz",
+      "rejuvenate-massage-oil-4oz"
+    ]
+  },
+  {
+    "shopifyId": "gid://shopify/Collection/63814500470",
+    "legacyId": "63814500470",
+    "handle": "our-best-sellers",
+    "title": "Our Best Sellers",
+    "description": "",
+    "image": {
+      "src": "https://cdn.shopify.com/s/files/1/1739/0033/collections/Collection-Banner_Perfume-Oil.jpg?v=1772645518",
+      "alt": "nemat amber oil spray"
+    },
+    "updatedAt": "2026-03-10T04:03:39-07:00",
+    "productCount": 12,
+    "productHandles": [
+      "amber-perfume",
+      "vanilla-musk-eau-de-parfum-spray-50-ml",
+      "amber-eau-de-parfum-travel-spray",
+      "vanilla-musk-eau-de-parfum-travel-spray",
+      "amber",
+      "vanilla-musk",
+      "egyptian-musk",
+      "musk-amber",
+      "white-musk",
+      "jasmine-blossom-eau-de-parfum-travel-spray",
+      "vanilla-musk-eau-de-parfum-travel-spray-copy",
+      "sandalwood-eau-de-parfum-travel-spray"
+    ]
+  },
+  {
+    "shopifyId": "gid://shopify/Collection/417323460",
+    "legacyId": "417323460",
+    "handle": "exotic-perfume-oils",
+    "title": "Perfume Oils",
+    "description": "",
+    "image": {
+      "src": "https://cdn.shopify.com/s/files/1/1739/0033/collections/Recommendations-emailer-1.jpg?v=1772726701",
+      "alt": "nemat amber oil"
+    },
+    "updatedAt": "2026-03-10T04:03:39-07:00",
+    "productCount": 20,
+    "productHandles": [
+      "amber",
+      "arabian-wood",
+      "egyptian-musk",
+      "gardenia-1",
+      "himalayan-musk",
+      "jannatul-firdaus",
+      "jasmine",
+      "lavender-1",
+      "lotus",
+      "majmua",
+      "mogra-indian-jasmine",
+      "musk-amber",
+      "nag-champa",
+      "narcissus",
+      "patchouli-1",
+      "ruh-gulab-rose",
+      "sandal-wood",
+      "tropical-bouquet",
+      "vanilla-musk",
+      "white-musk"
+    ]
+  },
+  {
+    "shopifyId": "gid://shopify/Collection/417323652",
+    "legacyId": "417323652",
+    "handle": "amber-perfume",
+    "title": "Perfume Sprays",
+    "description": "",
+    "image": {
+      "src": "https://cdn.shopify.com/s/files/1/1739/0033/collections/Nemat_2.jpg?v=1772646378",
+      "alt": "Perfume Sprays"
+    },
+    "updatedAt": "2026-03-10T04:03:39-07:00",
+    "productCount": 5,
+    "productHandles": [
+      "amber-perfume",
+      "jasmine-blossom-eau-de-parfum-spray-50-ml",
+      "red-rose-eau-de-parfum-spray-50-ml",
+      "sandalwood-eau-de-parfum-spray-50-ml",
+      "vanilla-musk-eau-de-parfum-spray-50-ml"
+    ]
+  },
+  {
+    "shopifyId": "gid://shopify/Collection/137108455542",
+    "legacyId": "137108455542",
+    "handle": "travel-sprays",
+    "title": "Travel Sprays",
+    "description": "",
+    "image": {
+      "src": "https://cdn.shopify.com/s/files/1/1739/0033/collections/10mlBlack_2_grande_7196caae-b702-4c9e-8412-02cc7f78542d.jpg?v=1772647368",
+      "alt": "nemat perfume atomizer"
+    },
+    "updatedAt": "2026-03-10T04:03:39-07:00",
+    "productCount": 5,
+    "productHandles": [
+      "amber-eau-de-parfum-travel-spray",
+      "vanilla-musk-eau-de-parfum-travel-spray",
+      "jasmine-blossom-eau-de-parfum-travel-spray",
+      "vanilla-musk-eau-de-parfum-travel-spray-copy",
+      "sandalwood-eau-de-parfum-travel-spray"
+    ]
+  }
+]
